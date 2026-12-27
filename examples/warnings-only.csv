@@ -1,0 +1,9 @@
+Campaign name,Ad set name,Ad name,Delivery,Objective,Day,Impressions,Reach,Frequency,Clicks (all),Link clicks,CTR (all),CTR (link click-through rate),CPC (all),CPC (cost per link click),"CPM (cost per 1,000 impressions)",Amount spent (USD),Result type,Results,Cost per result,Purchases conversion value,Purchase ROAS,Currency,Placement
+Shoes Sale,Broad Women,Video A,Active,Sales,2026-12-20,9000,2000,4.50,450,360,5.00,4.00,2.00,2.50,100.00,900.00,Purchases,45,20.00,3600.00,4.00,USD,Feed
+shoes  sale,Broad Men,Image B,Active,Sales,2026-12-21,8000,4000,2.00,320,240,4.00,3.00,2.00,2.67,80.00,640.00,Purchases,32,20.00,2560.00,4.00,USD,Feed
+Retargeting,Cart Viewers,Carousel C,Paused,Sales,2026-12-22,5000,2500,2.00,300,250,6.00,5.00,2.00,2.40,120.00,600.00,Purchases,30,20.00,2400.00,4.00,USD,Feed
+Prospecting,Lookalike,Lead D,Learning limited,Sales,2026-12-23,6000,3000,2.00,240,180,4.00,3.00,2.00,2.67,80.00,480.00,Purchases,24,20.00,1920.00,4.00,USD,Feed
+Premium,Broad,Lux E,Active,Sales,2026-12-24,5000,2500,2.00,250,200,5.00,4.00,3.60,4.50,180.00,900.00,Purchases,15,60.00,1800.00,2.00,USD,Feed
+Value,Prospecting,Ad F,Active,Sales,2026-12-25,10000,5000,2.00,500,400,6.00,4.00,2.00,2.50,100.00,1000.00,Purchases,50,20.00,4000.00,4.00,USD,Feed
+Frequency,Test,Ad G,Active,Sales,2026-12-26,10000,5000,2.80,500,400,5.00,4.00,2.00,2.50,100.00,1000.00,Purchases,50,20.00,4000.00,4.00,USD,Feed
+Future,Test,Ad H,Active,Sales,2027-01-05,5000,2500,2.00,250,200,5.00,4.00,2.00,2.50,100.00,500.00,Purchases,25,20.00,2000.00,4.00,USD,Feed

@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meta-ads-spend-doctor"
+version = "1.0.0"
+description = "Offline auditor for a Meta Ads Manager CSV export: zero-result spend ranked by waste, cost per result outliers, CTR, CPC, CPM, frequency and ROAS arithmetic breaks, frequency fatigue, learning limited and paused rows still spending, duplicate name spellings, mixed currencies, date gaps and spend spikes"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+
+[project.scripts]
+meta-ads-spend-doctor = "meta_ads_spend_doctor:main_entry"
+
+[tool.setuptools]
+py-modules = ["meta_ads_spend_doctor"]

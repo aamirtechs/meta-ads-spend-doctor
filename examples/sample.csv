@@ -1,0 +1,26 @@
+Campaign name,Ad set name,Ad name,Delivery,Objective,Day,Impressions,Reach,Frequency,Clicks (all),Link clicks,CTR (all),CTR (link click-through rate),CPC (all),CPC (cost per link click),"CPM (cost per 1,000 impressions)",Amount spent (USD),Result type,Results,Cost per result,Purchases conversion value,Purchase ROAS,Currency,Placement
+Shoes Sale,Broad Women,Video A,Active,Sales,2026-12-20,10000,5000,2.00,500,400,5.00,4.00,2.00,2.50,100.00,1000.00,Purchases,50,20.00,4000.00,4.00,USD,Feed
+Shoes Sale,Broad Men,Free Shoes B,Active,Sales,2026-12-21,20000,10000,2.00,600,500,3.00,2.50,2.50,3.00,75.00,1500.00,Purchases,0,,0.00,0.00,USD,Feed
+Shoes Sale,Interest,Coupon C,Active,Sales,2026-12-22,10000,8000,1.25,300,200,3.00,2.00,2.00,3.00,60.00,600.00,Purchases,0,,0.00,0.00,USD,Feed
+Retargeting,Cart Viewers,Carousel D,Learning limited,Sales,2026-12-23,18000,3000,6.00,540,360,3.00,2.00,2.00,3.00,60.00,1080.00,Purchases,36,30.00,2160.00,2.00,USD,Feed
+Promo,Old Promo,Ad E,Paused,Sales,2026-12-24,2000,1000,2.00,100,80,5.00,4.00,2.00,2.50,100.00,200.00,Purchases,10,20.00,800.00,4.00,USD,Feed
+Broken,Tracking,Ad F,Active,Sales,2026-12-24,0,0,,0,0,,,,,,75.00,Purchases,0,,0.00,0.00,USD,Feed
+Broken,Tracking,Ad G,Active,Sales,2026-12-24,100,80,1.25,150,200,150.00,200.00,2.00,1.50,3000.00,300.00,Purchases,10,30.00,600.00,2.00,USD,Feed
+Broken,Reach,Ad H,Active,Sales,2026-12-24,1000,2000,0.50,50,40,5.00,4.00,2.00,2.50,100.00,100.00,Purchases,5,20.00,400.00,4.00,USD,Feed
+Math,Broken,Ad I,Active,Sales,2026-12-25,10000,5000,2.00,500,400,9.00,4.00,5.00,2.50,999.00,1000.00,Purchases,50,20.00,4000.00,4.00,USD,Feed
+Math,Frequency,Ad J,Active,Sales,2026-12-25,10000,5000,2.90,500,400,5.00,4.00,2.00,2.50,100.00,1000.00,Purchases,50,20.00,4000.00,4.00,USD,Feed
+Premium,Broad,Lux K,Active,Sales,2026-12-25,5000,2500,2.00,250,200,5.00,4.00,6.00,7.50,300.00,1500.00,Purchases,10,150.00,1500.00,3.00,USD,Feed
+Value,Only,Ad L,Active,Sales,2026-12-26,4000,2000,2.00,200,160,5.00,4.00,2.00,2.50,100.00,400.00,Purchases,0,,800.00,2.00,USD,Feed
+shoes  sale,Broad Women,Video A2,Active,Sales,2026-12-26,5000,2500,2.00,250,200,5.00,4.00,2.00,2.50,100.00,500.00,Purchases,25,20.00,2000.00,4.00,USD,Feed
+Euro Test,Broad,Ad M,Active,Sales,2026-12-26,5000,2500,2.00,250,200,5.00,4.00,2.00,2.50,100.00,500.00,Purchases,25,20.00,2000.00,4.00,EUR,Feed
+Traffic,Blog,Ad N,Active,Traffic,2026-12-26,5000,2500,2.00,0,0,0.00,0.00,,,50.00,250.00,Link clicks,0,,0.00,0.00,USD,Feed
+Future,Test,Ad O,Active,Sales,2027-01-10,5000,2500,2.00,250,200,5.00,4.00,2.00,2.50,100.00,500.00,Purchases,25,20.00,2000.00,4.00,USD,Feed
+Broken,Numbers,Ad P,Active,Sales,2026-12-26,many,1000,,50,40,,,2.00,2.50,,100.00,Purchases,5,20.00,400.00,4.00,USD,Feed
+Broken,Negative,Ad Q,Active,Sales,2026-12-26,1000,500,2.00,50,40,5.00,4.00,-1.00,-1.25,-50.00,-50.00,Purchases,5,-10.00,200.00,-4.00,USD,Feed
+Shoes Sale,Broad Women,Video A,Active,Sales,2026-12-20,1000,500,2.00,50,40,5.00,4.00,2.00,2.50,100.00,100.00,Purchases,5,20.00,400.00,4.00,USD,Feed
+Daily,Always On,Spike Ad,Active,Sales,2026-12-20,5000,2500,2.00,250,200,5.00,4.00,0.40,0.50,20.00,100.00,Purchases,5,20.00,400.00,4.00,USD,Feed
+Daily,Always On,Spike Ad,Active,Sales,2026-12-21,5000,2500,2.00,250,200,5.00,4.00,0.40,0.50,20.00,100.00,Purchases,5,20.00,400.00,4.00,USD,Feed
+Daily,Always On,Spike Ad,Active,Sales,2026-12-22,5000,2500,2.00,250,200,5.00,4.00,0.40,0.50,20.00,100.00,Purchases,5,20.00,400.00,4.00,USD,Feed
+Daily,Always On,Spike Ad,Active,Sales,2026-12-23,5000,2500,2.00,250,200,5.00,4.00,0.40,0.50,20.00,100.00,Purchases,5,20.00,400.00,4.00,USD,Feed
+Daily,Always On,Spike Ad,Active,Sales,2026-12-24,5000,2500,2.00,250,200,5.00,4.00,0.40,0.50,20.00,100.00,Purchases,5,20.00,400.00,4.00,USD,Feed
+Daily,Always On,Spike Ad,Active,Sales,2026-12-26,30000,15000,2.00,1500,1200,5.00,4.00,0.40,0.50,20.00,600.00,Purchases,30,20.00,2400.00,4.00,USD,Feed
